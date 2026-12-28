@@ -1,0 +1,15 @@
+# R y RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Compilación de C++
+*.o
+*.so
+*.dll
+
+# Resultados pesados (se regeneran con los scripts)
+resultados/V1_resultados_*/
+resultados/V3_resultados_*/
+resultados/simulacion_paso1.rds
+resultados/simulacion_se_boot.rds
